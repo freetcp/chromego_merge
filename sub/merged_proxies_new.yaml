@@ -97,7 +97,7 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: Hong Kong_Central_hysteria_41
+- name: Hong Kong_Kowloon_hysteria_41
   type: hysteria
   server: quick.634570.xyz
   port: 34568
@@ -236,7 +236,7 @@ proxy-groups:
   - Germany_None_hysteria_11
   - United States_Los Angeles_hysteria_21
   - United States_Los Angeles_hysteria_31
-  - Hong Kong_Central_hysteria_41
+  - Hong Kong_Kowloon_hysteria_41
   - United States_None_tuic_51
   - France_None_hysteria_61
   - Unknown_hysteria2_71
@@ -259,7 +259,7 @@ proxy-groups:
   - Germany_None_hysteria_11
   - United States_Los Angeles_hysteria_21
   - United States_Los Angeles_hysteria_31
-  - Hong Kong_Central_hysteria_41
+  - Hong Kong_Kowloon_hysteria_41
   - United States_None_tuic_51
   - France_None_hysteria_61
   - Unknown_hysteria2_71
