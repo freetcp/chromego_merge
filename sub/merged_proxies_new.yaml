@@ -97,41 +97,33 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: United States_None_tuic_41
-  type: tuic
-  server: quick2.634570.xyz
-  port: 33556
-  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-  password: alvin9999.com
-  sni: quick2.634570.xyz
+- name: United States_None_hysteria_41
+  type: hysteria
+  server: 204.202.24.20
+  port: 35678
+  auth-str: dongtaiwang.com
+  up: 100 Mbps
+  down: 100 Mbps
+  sni: www.bing.com
+  skip-cert-verify: true
   alpn:
   - h3
-  disable-sni: false
-  reduce-rtt: false
-  udp-relay-mode: native
-  congestion-controller: bbr
-  skip-cert-verify: false
-  ip-version: ipv4
-  udp: true
-- name: United States_None_tuic_51
-  type: tuic
-  server: quick2.634570.xyz
-  port: 33556
-  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-  password: alvin9999.com
-  sni: quick2.634570.xyz
+  protocol: udp
+- name: United States_None_hysteria_51
+  type: hysteria
+  server: 204.202.24.20
+  port: 35678
+  auth-str: dongtaiwang.com
+  up: 100 Mbps
+  down: 100 Mbps
+  sni: www.bing.com
+  skip-cert-verify: true
   alpn:
   - h3
-  disable-sni: false
-  reduce-rtt: false
-  udp-relay-mode: native
-  congestion-controller: bbr
-  skip-cert-verify: false
-  ip-version: ipv4
-  udp: true
+  protocol: udp
 - name: France_None_hysteria_61
   type: hysteria
-  server: 62.210.124.132
+  server: 62.210.70.191
   port: 24667
   auth-str: dongtaiwang.com
   sni: bing.com
@@ -240,8 +232,8 @@ proxy-groups:
   - Germany_None_hysteria_11
   - United States_Los Angeles_hysteria_21
   - United States_Los Angeles_hysteria_31
-  - United States_None_tuic_41
-  - United States_None_tuic_51
+  - United States_None_hysteria_41
+  - United States_None_hysteria_51
   - France_None_hysteria_61
   - Unknown_hysteria2_71
   - Unknown_hysteria2_81
@@ -263,8 +255,8 @@ proxy-groups:
   - Germany_None_hysteria_11
   - United States_Los Angeles_hysteria_21
   - United States_Los Angeles_hysteria_31
-  - United States_None_tuic_41
-  - United States_None_tuic_51
+  - United States_None_hysteria_41
+  - United States_None_hysteria_51
   - France_None_hysteria_61
   - Unknown_hysteria2_71
   - Unknown_hysteria2_81
