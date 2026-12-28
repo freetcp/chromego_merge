@@ -25,6 +25,42 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
+- name: United States_None_mieru_01
+  type: mieru
+  server: 198.200.57.141
+  port: 55334
+  transport: TCP
+  username: alvin9999.com
+  password: alvin9999.com
+- name: United States_None_mieru_02
+  type: mieru
+  server: 157.254.223.43
+  port: 23456
+  transport: TCP
+  username: dongtaiwang.com
+  password: dongtaiwang.com
+- name: United States_None_shadowquic_03
+  type: shadowquic
+  server: 198.247.0.165
+  port: 25443
+  username: dongtaiwang.com
+  password: dongtaiwang.com
+  sni: www.yahoo.com
+  alpn:
+  - h3
+  zero-rtt: true
+  congestion-control: bbr
+- name: Unknown_shadowquic_04
+  type: shadowquic
+  server: 142.249.37.83
+  port: 52889
+  username: dongtaiwang.com
+  password: dongtaiwang.com
+  sni: www.yahoo.com
+  alpn:
+  - h3
+  zero-rtt: true
+  congestion-control: bbr
 - name: Germany_None_hysteria_11
   type: hysteria
   server: 5.83.129.143
@@ -195,6 +231,10 @@ proxy-groups:
   proxies:
   - 自动选择
   - DIRECT
+  - United States_None_mieru_01
+  - United States_None_mieru_02
+  - United States_None_shadowquic_03
+  - Unknown_shadowquic_04
   - Germany_None_hysteria_11
   - United States_Los Angeles_hysteria_21
   - United States_Los Angeles_hysteria_31
@@ -214,6 +254,10 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
+  - United States_None_mieru_01
+  - United States_None_mieru_02
+  - United States_None_shadowquic_03
+  - Unknown_shadowquic_04
   - Germany_None_hysteria_11
   - United States_Los Angeles_hysteria_21
   - United States_Los Angeles_hysteria_31
